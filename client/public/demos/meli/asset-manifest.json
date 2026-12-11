@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/demos/meli/static/css/main.71ce0fb0.css",
-    "main.js": "/demos/meli/static/js/main.4ad967ce.js",
+    "main.css": "/demos/meli/static/css/main.dd35f488.css",
+    "main.js": "/demos/meli/static/js/main.98ecea9e.js",
     "index.html": "/demos/meli/index.html",
-    "main.71ce0fb0.css.map": "/demos/meli/static/css/main.71ce0fb0.css.map",
-    "main.4ad967ce.js.map": "/demos/meli/static/js/main.4ad967ce.js.map"
+    "main.dd35f488.css.map": "/demos/meli/static/css/main.dd35f488.css.map",
+    "main.98ecea9e.js.map": "/demos/meli/static/js/main.98ecea9e.js.map"
   },
   "entrypoints": [
-    "static/css/main.71ce0fb0.css",
-    "static/js/main.4ad967ce.js"
+    "static/css/main.dd35f488.css",
+    "static/js/main.98ecea9e.js"
   ]
 }

@@ -7,11 +7,11 @@
   {
     "repository": "videogames-app",
     "path": "/demos/videogames/",
-    "sourceCommit": "133281abafbbeea225dcccdcddfea0b30fc190d8"
+    "sourceCommit": "89eb83e78926130259403499e39699c7d3e47f48"
   },
   {
     "repository": "meli",
     "path": "/demos/meli/",
-    "sourceCommit": "80f04448548a0f99318e4b8194123ef1f5da2039"
+    "sourceCommit": "d357fb0b707df9bd2234074392f5761b1c9a69ee"
   }
 ]

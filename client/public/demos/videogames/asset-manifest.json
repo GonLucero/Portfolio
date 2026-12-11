@@ -1,20 +1,20 @@
 {
   "files": {
-    "main.css": "/demos/videogames/static/css/main.15366f7d.chunk.css",
-    "main.js": "/demos/videogames/static/js/main.06d8b3d2.chunk.js",
-    "main.js.map": "/demos/videogames/static/js/main.06d8b3d2.chunk.js.map",
+    "main.css": "/demos/videogames/static/css/main.9e046abe.chunk.css",
+    "main.js": "/demos/videogames/static/js/main.77b9e81c.chunk.js",
+    "main.js.map": "/demos/videogames/static/js/main.77b9e81c.chunk.js.map",
     "runtime-main.js": "/demos/videogames/static/js/runtime-main.93056f23.js",
     "runtime-main.js.map": "/demos/videogames/static/js/runtime-main.93056f23.js.map",
     "static/js/2.44599931.chunk.js": "/demos/videogames/static/js/2.44599931.chunk.js",
     "static/js/2.44599931.chunk.js.map": "/demos/videogames/static/js/2.44599931.chunk.js.map",
     "index.html": "/demos/videogames/index.html",
-    "static/css/main.15366f7d.chunk.css.map": "/demos/videogames/static/css/main.15366f7d.chunk.css.map",
+    "static/css/main.9e046abe.chunk.css.map": "/demos/videogames/static/css/main.9e046abe.chunk.css.map",
     "static/js/2.44599931.chunk.js.LICENSE.txt": "/demos/videogames/static/js/2.44599931.chunk.js.LICENSE.txt"
   },
   "entrypoints": [
     "static/js/runtime-main.93056f23.js",
     "static/js/2.44599931.chunk.js",
-    "static/css/main.15366f7d.chunk.css",
-    "static/js/main.06d8b3d2.chunk.js"
+    "static/css/main.9e046abe.chunk.css",
+    "static/js/main.77b9e81c.chunk.js"
   ]
 }

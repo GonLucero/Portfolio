@@ -34,3 +34,5 @@ test('menu closes with Escape and recommendations cycle', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Recomendación anterior' }));
   expect(screen.getByText('Luis Rivera')).toBeInTheDocument();
 });
+
+test('shows five years, the profile photo in the header and a prominent studio link',()=>{render(<App/>);expect(screen.getByText('5 años',{exact:true})).toBeInTheDocument();expect(screen.getByRole('link',{name:'Gonzalo Lucero, inicio'}).querySelector('img')).toHaveAttribute('src','/profile.jpg');expect(document.querySelector('.nav-trama')).toHaveAttribute('href','https://trama-studios.netlify.app/')});
