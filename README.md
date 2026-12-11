@@ -22,7 +22,7 @@ npm run build
 CI=true npm test -- --watchAll=false
 ```
 
-En Vercel, conservar `client` como directorio raíz, `npm run build` como comando de compilación y `build` como salida. El script de build incluye compatibilidad con OpenSSL para webpack 4 en versiones modernas de Node.
+En Vercel, conservar `client` como directorio raíz, `npm run build` como comando de compilación y `build` como salida. El proyecto fija Node 24 en `package.json` y el script de build incluye compatibilidad con OpenSSL para webpack 4.
 
 ## Contacto
 
