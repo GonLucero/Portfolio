@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/demos/crypto/static/css/main.15021e4f.chunk.css",
+    "main.js": "/demos/crypto/static/js/main.d2be75e2.chunk.js",
+    "main.js.map": "/demos/crypto/static/js/main.d2be75e2.chunk.js.map",
+    "runtime-main.js": "/demos/crypto/static/js/runtime-main.0d20d656.js",
+    "runtime-main.js.map": "/demos/crypto/static/js/runtime-main.0d20d656.js.map",
+    "static/js/2.ee67f388.chunk.js": "/demos/crypto/static/js/2.ee67f388.chunk.js",
+    "static/js/2.ee67f388.chunk.js.map": "/demos/crypto/static/js/2.ee67f388.chunk.js.map",
+    "index.html": "/demos/crypto/index.html",
+    "static/css/main.15021e4f.chunk.css.map": "/demos/crypto/static/css/main.15021e4f.chunk.css.map",
+    "static/js/2.ee67f388.chunk.js.LICENSE.txt": "/demos/crypto/static/js/2.ee67f388.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.0d20d656.js",
+    "static/js/2.ee67f388.chunk.js",
+    "static/css/main.15021e4f.chunk.css",
+    "static/js/main.d2be75e2.chunk.js"
+  ]
+}

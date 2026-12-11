@@ -14,12 +14,12 @@ test('project filters show only the matching work and can be reset', () => {
   render(<App />);
   fireEvent.click(screen.getByRole('button', { name: 'IA', exact: true }));
   expect(screen.getByRole('heading', { name: 'LegalMove', exact: true })).toBeInTheDocument();
-  expect(screen.queryByRole('heading', { name: 'Videogames', exact: true })).not.toBeInTheDocument();
+  expect(screen.queryByRole('heading', { name: 'Playlog / Videogames', exact: true })).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole('button', { name: 'Mobile', exact: true }));
   expect(screen.getByRole('heading', { name: 'Fleet / LogiExpress', exact: true })).toBeInTheDocument();
   expect(screen.queryByRole('heading', { name: 'LegalMove', exact: true })).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole('button', { name: /Todos/ }));
-  expect(screen.getByRole('heading', { name: 'Videogames', exact: true })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Playlog / Videogames', exact: true })).toBeInTheDocument();
 });
 
 test('menu closes with Escape and recommendations cycle', () => {

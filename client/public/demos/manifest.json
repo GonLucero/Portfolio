@@ -1,0 +1,17 @@
+[
+  {
+    "repository": "crypto-web",
+    "path": "/demos/crypto/",
+    "sourceCommit": "81106f87577f4c0db9252d4f554273c6923ebf56"
+  },
+  {
+    "repository": "videogames-app",
+    "path": "/demos/videogames/",
+    "sourceCommit": "fdb37ffc914d0148bb1b8916563045302a71c17f"
+  },
+  {
+    "repository": "meli",
+    "path": "/demos/meli/",
+    "sourceCommit": "a8680e626aac712ddb159a67a4f84103e13079a3"
+  }
+]

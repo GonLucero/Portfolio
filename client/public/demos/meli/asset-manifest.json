@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/demos/meli/static/css/main.7d13bc32.css",
+    "main.js": "/demos/meli/static/js/main.f2833d2e.js",
+    "index.html": "/demos/meli/index.html",
+    "main.7d13bc32.css.map": "/demos/meli/static/css/main.7d13bc32.css.map",
+    "main.f2833d2e.js.map": "/demos/meli/static/js/main.f2833d2e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7d13bc32.css",
+    "static/js/main.f2833d2e.js"
+  ]
+}

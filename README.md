@@ -29,3 +29,8 @@ En Vercel, conservar `client` como directorio raíz, `npm run build` como comand
 El formulario prepara un email en la aplicación de correo del visitante. No afirma enviar mensajes desde un backend ni depende de credenciales externas. También se puede contactar directamente por email, LinkedIn o TRAMA.
 
 El contenido está en `client/src/PortfolioPage.js`; el diseño responsive y las animaciones están en `client/src/PortfolioPage.css`. Se respetan las preferencias de movimiento reducido.
+
+## Demos navegables
+Las demos se publican junto con el portfolio en `/demos/crypto/`, `/demos/videogames/` y `/demos/meli/`.
+
+Su código fuente está en los repositorios Crypto-Web, Videogames-APP y MELI. Para actualizarlas, clonar esos repos junto a este directorio, compilar cada `client` con `PUBLIC_URL=/demos/<nombre> npm run build`, ejecutar `python3 scripts/copy-demos.py` desde la raíz del portfolio y recompilar el portfolio. `public/demos/manifest.json` registra los commits de origen. No editar los bundles generados a mano.
