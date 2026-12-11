@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/demos/meli/items/:path*","destination":"/demos/meli/index.html"}]}
